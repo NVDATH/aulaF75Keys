@@ -31,7 +31,8 @@ that script sent with the frame the keyboard itself uses showed what was wrong (
 
 **As an add-on (recommended):**
 
-- [Download aulaF75Keys-0.1.nvda-addon](https://github.com)
+- [Download aulaF75Keys-0.1.nvda-addon](https://raw.githubusercontent.com/NVDATH/aulaF75Keys/main/aulaF75Keys-0.1.nvda-addon
+)
 
 Open the downloaded `.nvda-addon` file while NVDA is running, confirm the installation, and restart NVDA.
 
